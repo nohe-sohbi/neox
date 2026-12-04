@@ -41,7 +41,7 @@
   "overrides": {
     "cross-spawn": "7.1.0",
     "tinypool": "^2.1.2",
-    "brace-expansion@1.1.18": "1.1.20",
+    "brace-expansion": "2.1.6",
     "ajv": {
       "fast-uri": "3.1.7"
     },
@@ -50,13 +50,6 @@
     },
     "readdirp": {
       "picomatch": "2.3.2"
-    },
-    "minimatch@10.2.5": {
-      "brace-expansion": "5.0.11"
-    },
-    "minimatch@9.0.7": {
-      "brace-expansion": "2.1.6"
-    },
-    "brace-expansion@2.1.1": "2.1.6"
+    }
   }
 }
